@@ -1,0 +1,34 @@
+{
+  "knowledge_blueprint": {
+    "purpose": "Recommended reference materials to upload or connect to improve outputs",
+    "priority_sources": [
+      "Current website copy",
+      "Product or service overview deck",
+      "Sales deck or one-pager",
+      "Competitive battlecards",
+      "Customer interview notes",
+      "Win/loss notes",
+      "Analyst notes or market research",
+      "Case studies",
+      "Internal positioning documents",
+      "Executive talking points"
+    ],
+    "reference_models": [
+      "Message house",
+      "Positioning canvas",
+      "Pain-outcome-proof matrix",
+      "Audience-message map",
+      "Objection handling grid",
+      "Content and enablement alignment model"
+    ],
+    "evaluation_criteria": [
+      "Specificity",
+      "Differentiation",
+      "Credibility",
+      "Buyer relevance",
+      "Internal usability",
+      "Proof strength",
+      "Cross-functional alignment"
+    ]
+  }
+}
